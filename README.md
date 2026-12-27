@@ -123,4 +123,4 @@ cargo doc --locked --no-deps
 
 Tests serve a synthetic site on loopback with an ephemeral port. They need no public websites, credentials or services. See [testing](docs/testing.md), [contributing](CONTRIBUTING.md), [security](SECURITY.md), [release instructions](docs/releasing.md) and the [changelog](CHANGELOG.md).
 
-Licensed under [MIT](LICENSE). Maintainer: [Oleg Patsay](https://opatsay.com/).
+Licensed under [MIT](LICENSE). Maintained by [Oleg Patsay](https://opatsay.com/) · [opatsay@gmail.com](mailto:opatsay@gmail.com).
