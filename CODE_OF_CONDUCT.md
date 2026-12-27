@@ -6,5 +6,5 @@ Harassment, discriminatory language, threats and disclosure of private informati
 are not acceptable.
 
 Maintainers may edit/remove harmful contributions and restrict participation when
-necessary. Report unacceptable behavior privately to smmartbiz@gmail.com. Reports
+necessary. Report unacceptable behavior privately to opatsay@gmail.com. Reports
 will be handled with care for the privacy of everyone involved.
