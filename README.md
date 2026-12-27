@@ -2,6 +2,20 @@
 
 ahref is a Rust CLI crawler that turns a website into a directed link graph.
 
+Crawl the [sample site](docs/demo-site) and count its broken links. The homepage links to a guide and a missing archive.
+
+```bash
+ahref crawl http://127.0.0.1:8000 | sed -n '1,9p'
+```
+
+![ahref counts three known pages and finds one broken link](docs/assets/demo.gif)
+
+To try it, [install ahref](#install) and start the sample site from the repository root. Leave the server running and use the crawl command in a second terminal.
+
+```bash
+python3 -m http.server 8000 --bind 127.0.0.1 --directory docs/demo-site
+```
+
 ![Website pages connected into a directed link graph](docs/assets/hero.png)
 
 [![Rust checks](https://github.com/tenqz/ahref/actions/workflows/rust.yml/badge.svg)](https://github.com/tenqz/ahref/actions/workflows/rust.yml)
