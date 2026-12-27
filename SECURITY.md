@@ -3,7 +3,7 @@
 Security fixes target the current 1.x release after publication. Before publication,
 report problems against the development branch and include its commit hash.
 
-Report suspected vulnerabilities privately to smmartbiz@gmail.com, with affected version,
+Report suspected vulnerabilities privately to opatsay@gmail.com, with affected version,
 minimal reproduction and impact. Please omit credentials and private crawl results and
 allow investigation before public disclosure.
 
